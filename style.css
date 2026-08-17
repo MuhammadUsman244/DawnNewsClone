@@ -1,0 +1,602 @@
+html,body{
+margin:0;
+padding:0;
+overflow-x:hidden;
+
+}
+header ul li{
+    list-style-type:none;
+    padding:10px;
+    font-size:9px;
+    cursor:pointer;
+    white-space:nowrap;
+}
+header ul{
+    margin:0px;
+    padding:0px;
+    display:flex;
+    align-items:center;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+header{
+    background-color:black;
+    color:rgb(186, 186, 186);
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+}
+.logo img{
+    margin:15px 0px 0px 0px;
+    height:40px;   
+}
+#date{
+    color:rgb(121, 121, 121);
+    font-size:11px;
+}
+.logo > p{
+    font-size:11px;
+}
+.middleSection{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0px 16px;
+}
+.middleSection2{    
+    max-width:100%;
+    width:min-content;
+}
+.middleSection2 nav ul{
+    list-style-type:none;
+    display:flex;
+    align-items:center;
+    font-family:Arial, Helvetica, sans-serif;
+    padding:0px;
+    margin:0px;
+
+}
+
+.middleSection2 nav ul li{
+    padding:10px 6px;
+    font-size:11px;
+    white-space:nowrap;
+    margin:2px;
+}
+.middleSection2 nav ul li:hover{
+    background-color:rgb(203, 203, 203);
+    cursor:pointer;
+}
+.middleSection2 nav{
+    display:flex;
+    align-items:center;
+    border-top:3px solid black;
+    border-bottom:1px solid rgb(176, 176, 176);
+    overflow-x:auto;
+    gap:8px;
+    max-width:fit-content;
+    scrollbar-width:none;
+
+}
+.search{
+    display:flex;
+    align-items:center;
+    position:sticky;
+    right:0;
+    z-index:10;
+}
+.search input{
+    border-style:none;
+    width:100px;
+    outline:none;
+}
+.liveButton{
+    margin:8px 0px;
+}
+.liveButton button{
+    padding:4px 5px;
+    background-color:rgb(227, 0, 27);
+    border-style:none;
+    border-radius:4px;
+    color:white;
+}
+.liveCircle{
+    display:inline-block;
+    height:10px;
+    width:10px;
+    background:red;
+    border-radius:50%;
+    animation:gradient 1s linear infinite;
+
+}
+@keyframes gradient{
+    0%, 100%{
+        opacity:1;
+    }
+    50%{
+        background:white;
+    }
+}
+@media (max-width:700px){
+    header{
+        display:none;
+    }
+}
+.mainHeadline{
+    width:75%;
+}
+.mainHeadline h1{
+     font-size:40px;
+     margin:6px 0px;
+}
+.subHeadline img{
+    height:320px;
+    width:530px;
+}
+.subHeadline{
+    display:flex;
+    gap:16px;
+    margin-top:20px;
+}
+.line{
+    display:block;
+    height:1px;
+    background-color:rgb(196, 195, 195);
+    width:100%;
+}
+.relatedStories{
+    display:flex;
+    align-items:center;
+    gap:4px;
+}
+.relatedStories img {
+    height:50px;
+    width:60px;
+}
+.relatedStories p{
+    font-weight:bold;
+}
+.headline{
+    display:flex;
+    gap:20px;
+    padding-bottom:20px;
+    border-bottom:4px solid black;
+}
+.liveHeadline{
+    border-top:2px solid red;
+    width:25%;
+    background-color:rgb(246, 244, 244);
+    max-height:450px;
+    overflow-y:auto;
+}
+.liveHeadline > p{
+    text-align: center;
+    background-color:rgb(235, 234, 234);
+    margin:0px;
+    padding:12px 0px;
+    color:rgb(141, 0, 0);
+}
+.livePoints{
+    width:100%;
+    padding:0px 20px;
+    box-sizing:border-box; 
+    margin:26px 0px;
+}
+.redCircle{
+        display:inline-block;
+        height:14px;
+        width:14px;
+        background-color:red;
+        border-radius:50%;
+        box-sizing:border-box;
+}
+.otherStories{
+    display:flex;
+    width:100%;
+    gap:40px;
+    box-sizing:border-box;
+}
+.firstDivision{
+    height:auto;
+    width:100%;
+}
+.firstDivision h2{
+    margin-bottom:6px;
+}
+.firstDivision > img{
+    height:220px;
+    width:100%;
+}
+.news div img{
+    height:100px;
+    width:100px;
+    object-fit:cover;
+    display:inline-block;
+}
+.news > div{
+    display:flex;
+    gap:12px;
+}
+.news{
+    margin-bottom:16px;
+}
+.ReadStories1{
+    width:100%;
+    display:flex;
+    gap:20px;
+}
+.mainDivision{
+    width:70%;
+    height:fit-content;
+}
+.mainDivision1{
+    display:flex;
+    width:100%;
+    height:fit-content;
+    gap:40px;
+}
+
+.secondDivision{
+   width:60%;
+   max-width:150%;
+}
+.mustReadStories1{
+    width:100%;
+}
+.mustStory img{
+    width:100%;  
+}
+.mustStory p{
+    font-weight:bold;
+    text-align:center;
+    margin-top:4px;
+}
+.mustReadStories2{
+    width:100%;
+}
+.story{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    margin:4px 0px;
+}
+.story img{
+    height:50px;
+    width:50px;
+    object-fit:cover;
+}
+.story p{
+    margin:2px 0px 8px 0px;
+    font-size:14px;
+    font-weight:bold;
+    line-height:1.2;
+}
+.thirdDivision{
+    margin-top:50px;
+    width:40%;
+    max-width:120%;
+}
+.thirdDivision img{
+    width:100%;
+}
+.ReadStories2{
+    background-color:rgb(229, 230, 207);
+    width:100%;
+    padding:4px;
+}
+.ReadStories2 img{
+    width:240px;
+    height:120px;
+}
+.ReadStories3{
+    width:100%;
+    max-width:100%;
+    background-color:rgb(232, 235, 243);
+    padding:4px;
+    margin-top:20px;
+    font-size:11px;
+    font-family:Arial, Helvetica, sans-serif;
+    overflow:hidden;
+    box-sizing:border-box;
+}
+.ReadStories3 .nav .nav1 p{
+    margin:4px 0px;
+    color:red;
+}
+.ReadStories3 .nav .nav2 button{
+    border-style:none;
+    background-color:transparent;
+    padding:0px 6px;
+    font-size:11px;
+    cursor:pointer;
+}
+.ReadStories .nav .nav2 button:hover{
+    background-color:rgb(110, 109, 109);
+}
+.ReadStories3 .nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.ReadStories3 #content{
+    display:flex;
+    overflow-x:auto;
+    max-width:100%;
+    flex-grow:0;
+    flex-shrink:0;
+    box-sizing:border-box;
+}
+.contentCss{
+    flex-grow:0;
+    flex-shrink:0;
+    flex-basis:160px;
+    height:auto;
+    width:160px;
+    margin:6px 14px;
+}
+.contentCss img{
+    height:90px;
+    width:160px;
+}
+.contentCss p{
+    font-weight:bold;
+    font-size:14px;
+}
+.movingCards{
+    display:flex;
+    flex-direction:column;
+    padding-bottom:20px;
+    border-bottom:3px solid black;
+}
+.cardDiv{
+     display:flex;
+     width:100%;
+     align-items:center;
+     position:relative;
+}
+.cards{
+    width:100%;
+}
+.firstHalfCard{
+    width:50%;
+    text-align:center;
+}
+.secondHalfCard{
+    width:50%;
+}
+.secondHalfCard img{
+    width:100%;
+}
+.increamentButton,.decreamentButton{
+    width:fit-content;
+    height:fit-content;
+    padding:0px;
+    padding:4px 8px;
+    position:absolute;
+    border-radius:50%;
+    border-style:none;
+    background-color:grey;
+    color:white;
+    cursor:pointer;
+}
+.increamentButton{
+    left:97%;
+}
+.outsideNews{
+    width:100%;
+    display:flex;
+    gap:14px;
+    box-sizing:border-box;
+    border-bottom:3px solid black;
+}
+.opinion{
+    width:33%;
+}
+.editorial{
+    width:33%;
+}
+.opedWriters{
+    width:33%;
+}
+.insideNews{
+    display:flex;
+    gap:14px;
+    font-size:14px;
+    font-weight:bold;
+    width:100%;
+}
+.insideNews div div p{
+    margin-top:0px;
+}
+.business{
+    width:33%;
+}
+.sport{
+    width:33%;
+}
+.world{
+    width:33%;
+}
+.children{
+    display:flex;
+    margin:4px 0px;
+    justify-content:space-between;
+}
+.children img{
+    height:60px; 
+    width:60px;
+}
+.footerSection{
+    border-top:3px solid black;
+    display:flex; 
+    gap:20px;
+}
+.materialSection{
+    width:75%;
+}
+.adSection{
+    width:25%;
+}
+.imagesPart .time{
+    display:flex;
+    width:100%;
+    gap:16px;
+}
+.firstPart{
+    width:40%;
+    text-align:center; 
+}
+.firstPart img{
+    width:100%;
+}
+.secondPart{
+    display:flex;
+    width:60%;
+    flex-grow:0;
+    flex-shrink:0;
+    gap:16px;
+}
+.secondPart div img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+}
+.secondPart div{
+    width:50%;
+}
+.imagesPart{
+    border-bottom:3px solid black;
+}
+.lastSection{
+    display:flex;
+    gap:16px;
+}
+.lastSection div{
+    width:33%;
+}
+.lastSection div p{
+    margin:8px 0px;
+    font-size:12px;
+    font-weight:bold;
+}
+.lastSection div img{
+    height:180px;
+    width:100%;
+    object-fit:cover;
+}
+.bottomSection{
+    width:1320px;
+}
+.outerSection{
+    background-color:black;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.firstSection{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:16px 0px 8px; 
+}
+.firstSection div img{
+    width:100px;
+}
+.secondSection{
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    border-top:2px solid white; 
+    margin-top:8px;
+}
+.secondSection div ul{
+    list-style-type:none;
+    padding:0px;
+    margin:0px;
+}
+.secondSection div ul li{
+    cursor:pointer;
+    margin:12px 0px;
+    font-size:10px;
+}
+@media (max-width:1270px){
+    .thirdDivision{
+        display:none
+    }
+}
+@media (min-width: 830px) and (max-width: 1271px){
+    .headline{
+        flex-direction:column;
+    }
+    .mainHeadline{
+        width:100%;
+    }
+    .liveHeadline{
+        width:100%;
+    }
+    .thirdDivision{
+        display:none;
+    }
+    .adSection{
+        display:none;
+    }
+    .firstDivision{
+        width:35%;
+    }
+    .secondDivision{
+        width:100%;
+    }
+    .materialSection{
+        width:100%;
+    }
+}
+@media (max-width:829px){
+    .headline{
+        flex-direction:column;
+    }
+    .mainHeadline{
+        width:100%;
+    }
+    .liveHeadline{
+        width:100%;
+    }
+    .subHeadline{
+        flex-direction:column;
+        width:100%;
+    }
+    .smallHeadline{
+        width:100%;
+    }
+    .subHeadline img{
+        width:100%;
+    }
+    .smallHeadline .relatedStories img{
+        width:15%;
+        height:auto;
+    }
+    .relatedStories{
+        margin:8px 0px;
+    }
+    .thirdDivision{
+        display:none;
+    }
+    .adSection{
+        display:none;
+    }
+    .firstDivision{
+        width:35%;
+    }
+    .secondDivision{
+        width:100%;
+    }
+    .materialSection{
+        width:100%;
+    }
+}
